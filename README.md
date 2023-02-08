@@ -1,4 +1,4 @@
-<h1 align="center">Generador de Password</h1>
+<h1 align="center">Gerador de Password</h1>
 
 ## Índice 
 
@@ -7,7 +7,7 @@
 
 <h2 align="center">Descrição do Projeto</h2>
 
-<h4 align="center"> ✅ Generador de password 🚀 Finalizado ✅ </h4>
+<h4 align="center"> ✅ Gerador de password 🚀 Finalizado ✅ </h4>
 
 <p align="center">Gerador de senha entre 6 e 25 caracteres aleatórios.</p>
 
